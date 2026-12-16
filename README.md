@@ -64,7 +64,7 @@
 
 ### 💼 What I've Been Working On
 
-### Avysh — Full-Stack AI Intern
+### Avysh — Software Engineer Intern
 `November 2025 – Present`
 
 Working on full-stack product development, contributing to an ONDC buyer application and internal admin platforms.
